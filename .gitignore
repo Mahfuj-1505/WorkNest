@@ -65,3 +65,4 @@ data/db/
 backend_frontend.md
 jwt_auth.md
 app_req.md
+db_connection.md
